@@ -108,5 +108,16 @@
       "LEGO"
     ],
     "url": "https://github.com/jswale/pixel"
+  },
+  {
+    "name": "Badminton Tournament Manager",
+    "icon": "🏸",
+    "category": "Application",
+    "description": "Gestion de tournois de badminton.",
+    "tags": [
+      "TypeScript",
+      "Tournoi"
+    ],
+    "url": "https://badminton-tournament-manager-nu.vercel.app"
   }
 ]
