@@ -174,7 +174,7 @@
       "Android",
       "Widgets"
     ],
-    "private": true
+    "url": "https://github.com/jswale/counter-android"
   },
   {
     "name": "Yadis",
@@ -188,17 +188,6 @@
     "url": "https://github.com/jswale/Yadis"
   },
   {
-    "name": "KFE",
-    "icon": "🐾",
-    "category": "Jeux",
-    "description": "Extension de navigateur qui améliore l'ergonomie et les fonctionnalités du jeu MountyHall.",
-    "tags": [
-      "jQuery",
-      "JavaScript"
-    ],
-    "url": "https://github.com/jswale/KFE"
-  },
-  {
     "name": "ImageToBricks",
     "icon": "🖼️",
     "category": "Web",
@@ -208,15 +197,5 @@
       "LEGO"
     ],
     "url": "https://github.com/jswale/ImageToBricks"
-  },
-  {
-    "name": "Trivial",
-    "icon": "🥧",
-    "category": "Jeux",
-    "description": "Générateur de questionnaires façon Trivial Pursuit.",
-    "tags": [
-      "JavaScript"
-    ],
-    "url": "https://github.com/jswale/Trivial"
   }
 ]
