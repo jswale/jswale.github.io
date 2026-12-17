@@ -152,5 +152,16 @@
       "Sauvegarde"
     ],
     "url": "https://jswale.github.io/wartales-save/"
+  },
+  {
+    "name": "Mouse Jiggler",
+    "icon": "🖱️",
+    "category": "Application",
+    "description": "Application macOS de barre des menus qui garde le Mac éveillé en déplaçant la souris pendant l'inactivité.",
+    "tags": [
+      "Swift",
+      "macOS"
+    ],
+    "url": "https://github.com/jswale/mouse-jiggler"
   }
 ]
