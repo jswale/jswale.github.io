@@ -141,5 +141,16 @@
       "Puzzle"
     ],
     "url": "https://jswale.github.io/logic-square/"
+  },
+  {
+    "name": "Wartales — Co-op vers solo",
+    "icon": "💾",
+    "category": "Jeux",
+    "description": "Convertit une sauvegarde Wartales en coopération en partie solo.",
+    "tags": [
+      "Jeu",
+      "Sauvegarde"
+    ],
+    "url": "https://jswale.github.io/wartales-save/"
   }
 ]
