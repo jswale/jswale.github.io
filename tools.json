@@ -119,5 +119,27 @@
       "Tournoi"
     ],
     "url": "https://badminton-tournament-manager-nu.vercel.app"
+  },
+  {
+    "name": "Camping",
+    "icon": "⛺",
+    "category": "Jeux",
+    "description": "Jeu de puzzle à résoudre dans le navigateur.",
+    "tags": [
+      "Jeu",
+      "Puzzle"
+    ],
+    "url": "https://jswale.github.io/camping/"
+  },
+  {
+    "name": "Logic-Square",
+    "icon": "🧩",
+    "category": "Jeux",
+    "description": "Générateur de grilles de logimage (nonogramme), sans dépendance.",
+    "tags": [
+      "Jeu",
+      "Puzzle"
+    ],
+    "url": "https://jswale.github.io/logic-square/"
   }
 ]
