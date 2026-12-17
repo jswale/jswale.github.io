@@ -183,7 +183,7 @@ q.addEventListener("input", render);
 fetch("tools.json")
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(data => {
-    TOOLS = data;
+    TOOLS = data.sort((a, b) => a.name.localeCompare(b.name, "fr"));
     document.getElementById("count").textContent = TOOLS.length;
     setupFilters();
     render();
