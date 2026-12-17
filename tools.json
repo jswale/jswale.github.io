@@ -85,7 +85,8 @@
       "PHP",
       "Recettes"
     ],
-    "url": "https://github.com/jswale/eatme"
+    "url": "https://eatme.swale.fr/",
+    "code": "https://github.com/jswale/eatme"
   },
   {
     "name": "TerriSuite",
@@ -174,5 +175,48 @@
       "Widgets"
     ],
     "private": true
+  },
+  {
+    "name": "Yadis",
+    "icon": "🎞️",
+    "category": "Application",
+    "description": "Gestionnaire de médiathèque vidéo pour NAS ou serveur web, avec récupération automatique des métadonnées des films depuis TMDB.",
+    "tags": [
+      "PHP",
+      "JavaScript"
+    ],
+    "url": "https://github.com/jswale/Yadis"
+  },
+  {
+    "name": "KFE",
+    "icon": "🐾",
+    "category": "Jeux",
+    "description": "Extension de navigateur qui améliore l'ergonomie et les fonctionnalités du jeu MountyHall.",
+    "tags": [
+      "jQuery",
+      "JavaScript"
+    ],
+    "url": "https://github.com/jswale/KFE"
+  },
+  {
+    "name": "ImageToBricks",
+    "icon": "🖼️",
+    "category": "Web",
+    "description": "Convertit une photo en grille LEGO aux couleurs les plus proches, à partir d'une liste de briques.",
+    "tags": [
+      "PHP",
+      "LEGO"
+    ],
+    "url": "https://github.com/jswale/ImageToBricks"
+  },
+  {
+    "name": "Trivial",
+    "icon": "🥧",
+    "category": "Jeux",
+    "description": "Générateur de questionnaires façon Trivial Pursuit.",
+    "tags": [
+      "JavaScript"
+    ],
+    "url": "https://github.com/jswale/Trivial"
   }
 ]
