@@ -163,5 +163,16 @@
       "macOS"
     ],
     "url": "https://github.com/jswale/mouse-jiggler"
+  },
+  {
+    "name": "Instants",
+    "icon": "⏱️",
+    "category": "Application",
+    "description": "Application Android de chronomètres et comptes à rebours, avec widgets, sans compte ni connexion.",
+    "tags": [
+      "Android",
+      "Widgets"
+    ],
+    "private": true
   }
 ]
