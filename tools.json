@@ -197,5 +197,16 @@
       "LEGO"
     ],
     "url": "https://github.com/jswale/ImageToBricks"
+  },
+  {
+    "name": "Java PDF Compress",
+    "icon": "🗜️",
+    "category": "Application",
+    "description": "Compression de PDF en Java pur (Apache PDFBox) : le texte reste vectoriel et cherchable.",
+    "tags": [
+      "Java",
+      "PDF"
+    ],
+    "url": "https://github.com/jswale/java-pdf-compress"
   }
 ]
