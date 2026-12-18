@@ -8,7 +8,8 @@
       "React",
       "Quiz"
     ],
-    "url": "cine.html"
+    "url": "cine.html",
+    "code": "https://github.com/jswale/jswale.github.io/blob/main/cine.html"
   },
   {
     "name": "Email Validator",
@@ -19,7 +20,8 @@
       "JavaScript",
       "Email"
     ],
-    "url": "email.html"
+    "url": "email.html",
+    "code": "https://github.com/jswale/jswale.github.io/blob/main/email.html"
   },
   {
     "name": "Kingshot Alliance Map",
@@ -30,7 +32,8 @@
       "Jeu",
       "Planification"
     ],
-    "url": "kingshot.html"
+    "url": "kingshot.html",
+    "code": "https://github.com/jswale/jswale.github.io/blob/main/kingshot.html"
   },
   {
     "name": "Recamán",
@@ -41,7 +44,8 @@
       "Maths",
       "Canvas"
     ],
-    "url": "recaman.html"
+    "url": "recaman.html",
+    "code": "https://github.com/jswale/jswale.github.io/blob/main/recaman.html"
   },
   {
     "name": "Wartales — Commerce",
@@ -52,7 +56,8 @@
       "Jeu",
       "Optimisation"
     ],
-    "url": "wartales.html"
+    "url": "wartales.html",
+    "code": "https://github.com/jswale/jswale.github.io/blob/main/wartales.html"
   },
   {
     "name": "Multi Window",
@@ -63,7 +68,8 @@
       "JavaScript",
       "Canvas"
     ],
-    "url": "multi-window.html"
+    "url": "multi-window.html",
+    "code": "https://github.com/jswale/jswale.github.io/blob/main/multi-window.html"
   },
   {
     "name": "Gedcom JS Viewer",
@@ -119,7 +125,8 @@
       "TypeScript",
       "Tournoi"
     ],
-    "url": "https://badminton-tournament-manager-nu.vercel.app"
+    "url": "https://badminton-tournament-manager-nu.vercel.app",
+    "code": "https://github.com/jswale/badminton-tournament-manager"
   },
   {
     "name": "Camping",
@@ -130,7 +137,8 @@
       "Jeu",
       "Puzzle"
     ],
-    "url": "https://jswale.github.io/camping/"
+    "url": "https://jswale.github.io/camping/",
+    "code": "https://github.com/jswale/camping"
   },
   {
     "name": "Logic-Square",
@@ -141,7 +149,8 @@
       "Jeu",
       "Puzzle"
     ],
-    "url": "https://jswale.github.io/logic-square/"
+    "url": "https://jswale.github.io/logic-square/",
+    "code": "https://github.com/jswale/logic-square"
   },
   {
     "name": "Wartales — Co-op vers solo",
@@ -152,7 +161,8 @@
       "Jeu",
       "Sauvegarde"
     ],
-    "url": "https://jswale.github.io/wartales-save/"
+    "url": "https://jswale.github.io/wartales-save/",
+    "code": "https://github.com/jswale/wartales-save"
   },
   {
     "name": "Mouse Jiggler",
