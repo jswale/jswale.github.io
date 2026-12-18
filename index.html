@@ -96,7 +96,7 @@
   .foot { display: flex; justify-content: space-between; align-items: center; }
   .foot .go { text-decoration: none; }
   .foot .go::after { content: ""; position: absolute; inset: 0; border-radius: inherit; } /* toute la carte cliquable */
-  .gh { position: relative; z-index: 1; display: grid; place-items: center; width: 34px; height: 34px;
+  .gh { margin-left: auto; position: relative; z-index: 1; display: grid; place-items: center; width: 34px; height: 34px;
     border-radius: 10px; color: var(--muted); transition: color .2s, background .2s; }
   .gh:hover, .gh:focus-visible { color: var(--text); background: rgba(255,255,255,.08); outline: none; }
   .card:hover .go svg { transform: translate(4px, -4px); }
@@ -163,6 +163,7 @@ function render() {
     // Le dépôt est l'URL elle-même quand elle pointe vers GitHub, sinon le champ "code".
     const code = t.code || (/^https:\/\/github\.com\//.test(t.url || "") ? t.url : "");
     const main = t.private ? '<span class="lock">🔒 Projet privé</span>'
+      : t.url === code ? "" // "Ouvrir" ferait doublon avec l'icône GitHub
       : `<a class="go" ${out(t.url)}>Ouvrir ${arrow}</a>`;
     const gh = code ? `<a class="gh" ${out(code)} aria-label="Code source de ${esc(t.name)} sur GitHub" title="Voir sur GitHub">${ghIcon}</a>` : "";
     return `
