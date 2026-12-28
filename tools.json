@@ -218,5 +218,16 @@
       "PDF"
     ],
     "url": "https://github.com/jswale/java-pdf-compress"
+  },
+  {
+    "name": "Kigagne",
+    "icon": "🎲",
+    "category": "Jeux",
+    "description": "Application Android de comptage de points pour jeux de société (Skyjo, Tarot, Belote, Yams…), sans compte ni réseau.",
+    "tags": [
+      "Android",
+      "Kotlin"
+    ],
+    "url": "https://github.com/jswale/kigagne-android"
   }
 ]
