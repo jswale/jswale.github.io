@@ -222,7 +222,7 @@
   {
     "name": "Kigagne",
     "icon": "🎲",
-    "category": "Jeux",
+    "category": "Application",
     "description": "Application Android de comptage de points pour jeux de société (Skyjo, Tarot, Belote, Yams…), sans compte ni réseau.",
     "tags": [
       "Android",
